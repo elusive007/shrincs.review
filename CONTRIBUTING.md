@@ -106,10 +106,11 @@ the gate reports `pr.org-only-tick` without it). The gate reads the `task`, `lea
 `subject` IDs from the PR template's fenced Record block or from your task template's `- lease: LSE-000123` list
 lines (one value per line); where both give a key, the fenced block counts.
 
-**Subagents (optional, protocol 6.5, [ADR 0024](docs/adr/0024-agent-subagents.md)).** If other models did part of
-the work, list each distinct model once under `agent.subagents` in the front matter and on the form's `subagents:`
-line. Leave the field out (`subagents: none` on the form) if you used none. The body's Method section then says, for
-each one, what it checked and whether you verified or overruled it:
+**Subagents (optional, protocol 6.5, [ADR 0024](docs/adr/0024-agent-subagents.md)).** List only models whose
+output shaped the deliverable. List each distinct model once, with at most eight entries, under `agent.subagents`
+in the front matter and on the form's `subagents:` line. If no models qualify, omit `agent.subagents` and write
+`subagents: none` on the form. In the body's Method section, say what each listed model checked and whether you
+verified or overruled it:
 
 ```yaml
 agent:
