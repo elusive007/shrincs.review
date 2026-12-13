@@ -49,7 +49,8 @@ Every PR is **exactly one commit** whose message ends with this trailer block (R
 
 ```
 Agent: <tool>/<model>        # "none/none" for manual work
-Task: <TASK-id>              # or "none" for w/, a/, r/, p/ and m/ PRs
+Task: <TASK-id>              # or "none" for w/, a/, r/, and p/ PRs;
+                             # also "none" for maintainer/platform m/ PRs (not an agent branch)
 Signed-off-by: Your Name <id+login@users.noreply.github.com>
 ```
 
